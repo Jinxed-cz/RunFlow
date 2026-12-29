@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RunFlow</string>
+    <string name="treadmill_model_name">Domyos T900D</string>
+    <string name="tab_home">Trénink</string>
+    <string name="tab_programs">Programy</string>
+    <string name="tab_media">Média</string>
+    <string name="tab_history">Historie</string>
+    <string name="tab_stats">Statistiky</string>
+</resources>

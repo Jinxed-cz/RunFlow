@@ -1,0 +1,6 @@
+{
+  "name": "RunFlow",
+  "description": "Univerzální aplikace pro běžecké pásy (Bluetooth FTMS) s režimy a programy, profily běžců, sledováním váhy, statistikami, exportem do Stravy, vestavěným KinoLAN DLNA přehrávačem a mini-prohlížečem s AdBlockem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
